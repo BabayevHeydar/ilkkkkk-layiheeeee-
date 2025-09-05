@@ -1,0 +1,190 @@
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    background-color: #f7f9fc; /* Açıq boz fon */
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+    background-color: #ffffff;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+    color: #333;
+}
+
+.menu-icon {
+    font-size: 22px;
+    color: #666;
+    cursor: pointer;
+}
+
+.search-container {
+    padding: 60px 20px;
+    background-color: #e0f2f1; /* Açıq yaşıl fon */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-bottom: 1px solid #ccc;
+}
+
+.search-input {
+    width: 60%;
+    max-width: 600px;
+    padding: 15px 20px;
+    border: 1px solid #ddd;
+    border-right: none;
+    border-radius: 8px 0 0 8px;
+    font-size: 16px;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+.search-input:focus {
+    border-color: #2e8b57;
+}
+
+.search-button {
+    padding: 15px 20px;
+    border: none;
+    background-color: #4db6ac; /* Açıq yaşıl rəng */
+    color: #fff;
+    border-radius: 0 8px 8px 0;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s;
+}
+
+.search-button:hover {
+    background-color: #2e8b57;
+}
+
+.main-content {
+    padding: 30px 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+    color: #555;
+}
+
+.section-title {
+    font-size: 24px;
+    font-weight: 600;
+}
+
+.page-info {
+    font-size: 14px;
+}
+
+.photo-gallery {
+    display: grid;
+    gap: 20px;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+}
+
+.photo-card {
+    background-color: #ffffff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease-in-out;
+}
+
+.photo-card:hover {
+    transform: translateY(-5px);
+}
+
+.photo-card img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.photo-details {
+    display: flex;
+    justify-content: space-between;
+    padding: 12px 18px;
+    color: #888;
+    font-size: 13px;
+    border-top: 1px solid #f0f0f0;
+}
+
+.pagination {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 40px;
+    gap: 10px;
+}
+
+.pagination-btn, .page-number {
+    padding: 12px 20px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    background-color: #fff;
+    cursor: pointer;
+    font-size: 15px;
+    transition: all 0.3s;
+}
+
+.pagination-btn {
+    background-color: #4db6ac;
+    color: #fff;
+    border-color: #4db6ac;
+}
+
+.pagination-btn:hover {
+    background-color: #2e8b57;
+    border-color: #2e8b57;
+}
+
+.page-number.active {
+    background-color: #2e8b57;
+    color: #fff;
+    border-color: #2e8b57;
+    font-weight: bold;
+}
+
+.page-number:hover {
+    background-color: #eee;
+}
+
+/* Responsivlik (Mobil cihazlar üçün) */
+@media (max-width: 768px) {
+    .search-input {
+        width: 100%;
+        border-radius: 8px;
+        margin-bottom: 10px;
+    }
+
+    .search-button {
+        width: 100%;
+        border-radius: 8px;
+    }
+
+    .search-container {
+        flex-direction: column;
+        padding: 30px 20px;
+    }
+
+    .section-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .page-info {
+        margin-top: 5px;
+    }
+}
